@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.output/
+.wxt/
+*.tsbuildinfo
+
+# runtime data
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# local env / secrets
+.env
+.env.*
+
+# build artifacts
+kakioki
+apps/cli/kakioki
+
+# os
+.DS_Store

@@ -1,0 +1,28 @@
+{
+  "name": "@kakioki/cli",
+  "version": "0.0.0",
+  "private": true,
+  "bin": {
+    "kakioki": "./src/cli.ts"
+  },
+  "type": "module",
+  "scripts": {
+    "cli": "bun run src/cli.ts",
+    "build": "bun build src/cli.ts --compile --outfile kakioki",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "lint": "oxlint .",
+    "fmt": "oxfmt .",
+    "fmt:check": "oxfmt --check .",
+    "check": "bun run typecheck && bun run lint && bun run fmt:check && bun test"
+  },
+  "dependencies": {
+    "@kakioki/shared": "workspace:*",
+    "commander": "15.1.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@kakioki/server": "workspace:*",
+    "@types/bun": "1.4.5"
+  }
+}

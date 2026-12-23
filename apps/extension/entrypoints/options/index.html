@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>kakioki options</title>
+    <link rel="stylesheet" href="./options.css" />
+  </head>
+  <body>
+    <h1>kakioki options</h1>
+    <form id="form">
+      <label>
+        Server URL
+        <input
+          id="serverUrl"
+          name="serverUrl"
+          type="url"
+          placeholder="https://kakioki.example.com"
+          required
+        />
+      </label>
+      <label>
+        Access token
+        <input id="token" name="token" type="password" autocomplete="off" required />
+      </label>
+      <div class="row">
+        <button type="submit">Save</button>
+        <span id="status" class="muted"></span>
+      </div>
+      <p id="permission" class="muted"></p>
+    </form>
+    <script type="module" src="./index.ts"></script>
+  </body>
+</html>

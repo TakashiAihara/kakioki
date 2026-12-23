@@ -1,0 +1,24 @@
+{
+  "name": "kakioki",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Leave visual annotations (doodles and comments) on live web UIs from a Chrome extension; a sync server feeds them to AI agents",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "check": "bun run --filter '@kakioki/*' check",
+    "prepare": "lefthook install"
+  },
+  "devDependencies": {
+    "lefthook": "^2.3.2",
+    "oxfmt": "^0.64.0",
+    "oxlint": "^1.79.0",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "bun": ">=1.3.13"
+  }
+}
