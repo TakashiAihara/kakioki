@@ -2,7 +2,7 @@
 
 # Build stage: compile the server into a single binary so the runtime image
 # carries no readable TypeScript source.
-FROM oven/bun:1.3.13 AS build
+FROM oven/bun:1.5.0 AS build
 WORKDIR /app
 
 COPY package.json bun.lock ./
@@ -19,7 +19,7 @@ COPY apps/server ./apps/server
 
 RUN bun run --filter @kakioki/server build
 
-FROM oven/bun:1.3.13
+FROM oven/bun:1.5.0
 WORKDIR /app
 
 COPY --from=build /app/apps/server/kakioki-server ./kakioki-server
