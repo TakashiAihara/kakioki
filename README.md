@@ -84,7 +84,7 @@ bun install
 bun run check        # typecheck + oxlint + oxfmt --check + bun test, all packages
 ```
 
-- Runtime is pinned by `.mise.toml` (bun 1.3.13).
+- Runtime is pinned by `.mise.toml`.
 - `bun run --filter @kakioki/extension build` produces the loadable extension.
 - `Dockerfile` builds a single-binary server image (`ghcr.io/<owner>/kakioki` on pushes to `main`).
 
